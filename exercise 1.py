@@ -37,5 +37,5 @@ else:
 
 # Display the result
 print("BMI RESULT ")
-print(f"Your BMI is: {bmi:.2f}")
+print(f"Your BMI is: {bmi:.4f}")
 print(f"Your BMI Category is: {category}")

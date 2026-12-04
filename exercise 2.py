@@ -27,7 +27,7 @@ scores = [float(score) for score in user_input.split(",")]
 results = []
 
 # Iterate through each score
-for score in scores:
+for score in scores: 
 
     # Determine the grade
     if score >= 90:
